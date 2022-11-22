@@ -10,6 +10,14 @@ Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digit
 
 [Link naar het Figma ontwerp](https://www.figma.com/file/7fbBsSjfXP1JDvlKOW7sYz/Vervoerregio-Amsterdam-Styleguide?node-id=0%3A1&t=Sd8a4FOtPDWqoA81-1 )
 
+### Stefan
+
 ## Bouwen
+Voor het bouwen spraken we af dat iedereen eerst een eigen css bestand op zou zetten om merge conflicten te voorkomen. Deze zou dezelfde naamgeving hebben als het html bestand waarin men werkt. Bijvoorbeeld: wanneer iemand het component layout op zich had genomen, werkt hij in de bestanden layout.html en layout.css.
+
+Hieronder bevinden zich alle links van mensen met hun resultaat en component wat ieder had opgepakt. 
+
+
+### Stefan
 
 
