@@ -47,3 +47,15 @@ Om het kleuren-component te maken heb ik de layout van Stefan als opzetje gebrui
 
 ***
 
+## Tim
+
+We hebben gekozen om de layout van Stefan te gebruiken, hiermee had iedereen dezelfde pagina waar je in kon werken. Dit ging zeker niet vlekkeloos maar uiteindelijk is wel gelukt. Het bouwen ging erg moeizaam, daarom heb ik er voor mezelf te lang aan gewerkt. 
+
+De pagina is tot stand gekomen doormiddel van grid & flexbox, mooi om het samen te gebruiken, dit had ik nog niet gedaan. 
+
+[Styleguide](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/)
+
+
+***
+
+
