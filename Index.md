@@ -12,6 +12,11 @@ Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digit
 
 ### Stefan
 
+### Tom
+
+Voor het kleuren-component heb ik tijdens de ontwerpfase eerst een los Figma bestand aangemaakt. Hierin hebben Wesley en ik meerdere layouts gemaakt. Het eindontwerp is dus door middel van divergeren en convergeren tot stand gekomen.
+[Kleuren Figma bestand](https://www.figma.com/file/C12YIboNg77PQXHJPHDXrK/Kleurtjes?node-id=0%3A1&t=dylXSzVNq3u7AeOB-0)
+
 ## Bouwen
 Voor het bouwen spraken we af dat iedereen eerst een eigen css bestand op zou zetten om merge conflicten te voorkomen. Deze zou dezelfde naamgeving hebben als het html bestand waarin men werkt. Bijvoorbeeld: wanneer iemand het component layout op zich had genomen, werkt hij in de bestanden layout.html en layout.css.
 
@@ -20,4 +25,7 @@ Hieronder bevinden zich alle links van mensen met hun resultaat en component wat
 
 ### Stefan
 
+### Tom
 
+Om het kleuren-component te maken heb ik de layout van Stefan als opzetje gebruikt. Hier hebben we als team voor gekozen, zodat iedere pagina dezelfde verhoudingen had. Binnen een folder is de code voor het kleuren-component uitgewerkt. Hiervoor heb ik binnen aparte html en css bestanden gewerkt. Om de kleurenblokken te tonen, heb ik flexbox toegepast.
+[Kleuren-component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
