@@ -77,4 +77,12 @@ De pagina is tot stand gekomen doormiddel van grid & flexbox, mooi om het samen 
 
 ***
 
+### Siem & Tristan
+
+Ook wij hebben de layout van Stefan gebruikt. Vervolgens hebben wij hier onze buttons in gemaakt. Tijdens het bouwen waren er wat problemen met de styling van de buttons. De css file die bij Stefan zijn layout hoort, had nog een aantal styling properties voor algemene button elementen waardoor onze buttons een transition kregen. Die was niet de bedoeling dus hebben wij de layout css file ook aangepast en de styling voor algemene buttons verwijderd. 
+
+
+***
+
+
 
