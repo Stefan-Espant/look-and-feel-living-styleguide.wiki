@@ -14,6 +14,10 @@ Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digit
 
 De lay-out en globale componenten was mijn taak en ontwerp ik eerst in Figma. Onder lay-out vallen de `header`, de `aside`, `main` en `footer`
 
+<img width="800" alt="Schermafbeelding 2022-11-25 om 11 51 56" src="https://user-images.githubusercontent.com/89298385/203967709-ba31cc45-ab8b-4212-b648-239c1d327b3c.png">
+
+***
+
 ### Tom
 
 Voor het kleuren-component heb ik tijdens de ontwerpfase eerst een los Figma bestand aangemaakt. Hierin hebben Wesley en ik meerdere layouts gemaakt. Het eindontwerp is dus door middel van divergeren en convergeren tot stand gekomen.
