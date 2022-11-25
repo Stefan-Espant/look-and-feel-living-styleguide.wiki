@@ -41,6 +41,13 @@ Hieronder bevinden zich alle links van mensen met hun resultaat en component wat
 
 ### Stefan
 
+De layout is het visuele skelet van de website, daarom had ik vrij snel de layout opgemaakt zodat iedereen daar gebruik van kon maken.
+Hiervoor heb ik een eigen .html en .css bestand opgezet.
+
+<img width="1512" alt="Schermafbeelding 2022-11-25 om 11 47 51" src="https://user-images.githubusercontent.com/89298385/203967165-cccd0b1e-ad3b-4edd-9d92-5bc7e289a878.png">
+
+[Layout-component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/layout.html)
+
 ### Tom
 
 Om het kleuren-component te maken heb ik de layout van Stefan als opzetje gebruikt. Hier hebben we als team voor gekozen, zodat iedere pagina dezelfde verhoudingen had. Binnen een folder is de code voor het kleuren-component uitgewerkt. Hiervoor heb ik binnen aparte html en css bestanden gewerkt. Om de kleurenblokken te tonen, heb ik flexbox toegepast.
