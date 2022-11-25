@@ -2,7 +2,7 @@
 
 Maandag trapte we gezamelijk af met het maken van een interface inventory. Stefan zette een Miro board op en classificeerden we alle componenten die onder een styleguide vallen. 
 
-[Link naar het Miro bord](https://miro.com/app/board/uXjVPEczOdg=/?share_link_id=896807948032 )
+[Ga naar de interface inventory](https://miro.com/app/board/uXjVPEczOdg=/?share_link_id=896807948032 )
 
 ## Ontwerpen
 
