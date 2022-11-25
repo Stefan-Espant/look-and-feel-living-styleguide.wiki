@@ -38,8 +38,10 @@ Voor de styleguide heb ik navigatie op mij genomen, hiervoor heb ik een apart fi
 
 Voor de styleguide hebben wij de buttons voor onze rekening genomen. We zijn begonnen met het kiezen van styling voor de verschillende soorten states van een button. Eerst hebben we in kaart gebracht welke buttons er gebruikt worden op de site van de vervoerregio. Hier kwamen wij tot de conclusie dat ze niet zo veel buttons gebruiken die een focus of active state styling bevatten, maar wel de normale state buttons gebruiken. Hierbij hebben we buttons gemaakt voor de normal, active, focus en hover state.
 
-![image](https://user-images.githubusercontent.com/43402897/203988626-8dbec2ed-de95-452b-8014-a85d4edf5d93.png)
+![image](https://user-images.githubusercontent.com/43402897/203990613-dcd3f036-6dc8-40f3-bdc8-64fd85e1d11f.png)
 
+
+***
 
 
 ## Bouwen
