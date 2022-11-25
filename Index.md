@@ -12,6 +12,7 @@ Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digit
 
 ### Stefan
 
+De lay-out en globale componenten was mijn taak en ontwerp ik eerst in Figma. Onder lay-out vallen de `header`, de `aside`, `main` en `footer`
 
 ### Tom
 
