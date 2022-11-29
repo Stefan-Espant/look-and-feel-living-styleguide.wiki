@@ -4,6 +4,10 @@ Maandag trapte we gezamelijk af met het maken van een interface inventory. Stefa
 
 [Ga naar de interface inventory](https://miro.com/app/board/uXjVPEczOdg=/?share_link_id=896807948032 )
 
+### Wesley
+
+Tijdens de analyse fase zijn Tom en ik begonnen met het bekijken van het kleurenstelsel van de huidige website en styleguide van Vervoerregio Amsterdam. We hebben vervolgens samen met ons groepje alle kleuren samen neergezet in ons gezamenlijke miro bord. Vervolgens zijn Tom en ik aan de slag gegaan met het verzamelen van deze kleuren zodat we aan de ontwerp fase konden beginnen.
+
 ## Ontwerpen
 
 Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digitaal het ontwerp in zijn of haar artboard kon uitwerken voor de code.
@@ -22,6 +26,9 @@ De lay-out en globale componenten was mijn taak en ontwerp ik eerst in Figma. On
 
 Voor het kleuren-component heb ik tijdens de ontwerpfase eerst een los Figma bestand aangemaakt. Hierin hebben Wesley en ik meerdere layouts gemaakt. Het eindontwerp is dus door middel van divergeren en convergeren tot stand gekomen.
 [Kleuren Figma bestand](https://www.figma.com/file/C12YIboNg77PQXHJPHDXrK/Kleurtjes?node-id=0%3A1&t=dylXSzVNq3u7AeOB-0)
+
+
+
 
 ***
 
