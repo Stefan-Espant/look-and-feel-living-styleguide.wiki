@@ -4,10 +4,6 @@ Maandag trapte we gezamelijk af met het maken van een interface inventory. Stefa
 
 [Ga naar de interface inventory](https://miro.com/app/board/uXjVPEczOdg=/?share_link_id=896807948032 )
 
-### Wesley
-
-Tijdens de analyse fase zijn Tom en ik begonnen met het bekijken van het kleurenstelsel van de huidige website en styleguide van Vervoerregio Amsterdam. We hebben vervolgens samen met ons groepje alle kleuren samen neergezet in ons gezamenlijke miro bord. Vervolgens zijn Tom en ik aan de slag gegaan met het verzamelen van deze kleuren zodat we aan de ontwerp fase konden beginnen.
-
 ## Ontwerpen
 
 Na de interface inventory zette Stefan het Figma ontwerp op zodat iedereen digitaal het ontwerp in zijn of haar artboard kon uitwerken voor de code.
@@ -27,9 +23,13 @@ De lay-out en globale componenten was mijn taak en ontwerp ik eerst in Figma. On
 Voor het kleuren-component heb ik tijdens de ontwerpfase eerst een los Figma bestand aangemaakt. Hierin hebben Wesley en ik meerdere layouts gemaakt. Het eindontwerp is dus door middel van divergeren en convergeren tot stand gekomen.
 [Kleuren Figma bestand](https://www.figma.com/file/C12YIboNg77PQXHJPHDXrK/Kleurtjes?node-id=0%3A1&t=dylXSzVNq3u7AeOB-0)
 
+***
 
+### Wesley
 
+Voorafgaand aan de ontwerpfase zijn Tom en ik begonnen met het bekijken van het kleurenstelsel van de huidige website en styleguide van Vervoerregio Amsterdam. We hebben vervolgens samen met ons groepje alle kleuren samen neergezet in ons gezamenlijke miro bord. Vervolgens zijn Tom en ik aan de slag gegaan met het verzamelen van deze kleuren. De ontwerpfase begon met het aanmaken van een gezamelijk Figma bestand samen met Tom. We hebben hier vijf verschillende schetsen gemaakt voor onze kleuren pagina in de style guide. We zijn af en toe naar ons groepje gegaan en hebben om feedback gevraagd en hebben gevraagd wat ze vonden van ons design en of ze het eens waren met onze design keuzes. Toen Tom, ik en de andere tevreden waren met ons design zijn we begonnen aan de bouwfase.
 
+Je kan ons Figma bestand hier vinden: [Figma Bestand](https://www.figma.com/file/C12YIboNg77PQXHJPHDXrK/Kleurtjes?t=FhXQsqSrRFsuUR4m-0)
 ***
 
 
@@ -71,6 +71,8 @@ Hiervoor heb ik een eigen .html en .css bestand opgezet.
 Om het kleuren-component te maken heb ik de layout van Stefan als opzetje gebruikt. Hier hebben we als team voor gekozen, zodat iedere pagina dezelfde verhoudingen had. Binnen een folder is de code voor het kleuren-component uitgewerkt. Hiervoor heb ik binnen aparte html en css bestanden gewerkt. Om de kleurenblokken te tonen, heb ik flexbox toegepast.
 [Kleuren-component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
 
+
+
 ***
 
 ## Tim
@@ -81,6 +83,11 @@ De pagina is tot stand gekomen doormiddel van grid & flexbox, mooi om het samen 
 
 [Styleguide](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/)
 
+***
+
+## Wesley
+
+We hebben als groepje ervoor gekozen om een template te maken van Stefan zijn Vervoerregio Amsterdam website layout. Door deze keuze heeft elke pagina van onze style dezelfde verhoudingen. Tom en ik hebben in hetzelfde bestand gewerkt doormiddel van Liveshare binnen Visual Studio Code. Hier heb ik de eind schets uitgewerkt in een aparte html en css. Onze schets bestaat uit kleurblokken, deze hebben we gemaakt doormiddel van flexbox. 
 
 ***
 
