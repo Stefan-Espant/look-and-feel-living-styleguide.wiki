@@ -87,8 +87,9 @@ De pagina is tot stand gekomen doormiddel van grid & flexbox, mooi om het samen 
 
 ## Wesley
 
-We hebben als groepje ervoor gekozen om een template te maken van Stefan zijn Vervoerregio Amsterdam website layout. Door deze keuze heeft elke pagina van onze style dezelfde verhoudingen. Tom en ik hebben in hetzelfde bestand gewerkt doormiddel van Liveshare binnen Visual Studio Code. Hier heb ik de eind schets uitgewerkt in een aparte html en css. Onze schets bestaat uit kleurblokken, deze hebben we gemaakt doormiddel van flexbox. 
+We hebben als groepje ervoor gekozen om een template te maken van Stefan zijn Vervoerregio Amsterdam website layout. Door deze keuze heeft elke pagina van onze style dezelfde verhoudingen. Tom en ik hebben in hetzelfde bestand gewerkt doormiddel van Liveshare binnen Visual Studio Code. Hier heb ik de eind schets uitgewerkt in een aparte html en css. Onze schets bestaat uit kleurblokken, deze hebben we gemaakt doormiddel van flexbox. Tijdens het maken van de website heb ik rekening gehouden met de andere onderdelen uit onze styleguide. Denk hier aan typografie. Hierdoor heb ik geprobeert de pagina zoveel mogelijk overeen te laten komen met de andere het werk van de anderen om één geheel te vormen.
 
+Het kleuren component kan hier hier vinden: [Kleuren Component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
 ***
 
 ### Siem & Tristan
