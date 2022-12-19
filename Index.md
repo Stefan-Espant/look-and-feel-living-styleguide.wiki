@@ -50,8 +50,14 @@ Voor de styleguide hebben wij de buttons voor onze rekening genomen. We zijn beg
 
 ![image](https://user-images.githubusercontent.com/43402897/203990613-dcd3f036-6dc8-40f3-bdc8-64fd85e1d11f.png)
 
-
 ***
+
+
+## Amir
+Ik moest zorgen om de links te ontwerpen voor de living style guide.
+Dit is een beetje hoe mijn ontwerp moest er uit zien
+<img width="1725" alt="image" src="https://user-images.githubusercontent.com/81859699/208425162-af816028-c2e1-4e46-8af5-0c9c826cce48.png">
+
 
 
 ## Bouwen
@@ -117,5 +123,8 @@ Ook wij hebben de layout van Stefan gebruikt. Vervolgens hebben wij hier onze bu
 
 ***
 
+Ik heb heel simple de links gebouwd 
+Dit is de live webpagina van de links:
+https://styleguide-vervoerregioamsterdam.student.fdnd.nl/links
 
 
