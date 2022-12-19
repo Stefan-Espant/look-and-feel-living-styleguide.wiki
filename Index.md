@@ -124,6 +124,8 @@ Ook wij hebben de layout van Stefan gebruikt. Vervolgens hebben wij hier onze bu
 ***
 
 Ik heb heel simple de links gebouwd 
+
+
 Dit is de live webpagina van de links:
 https://styleguide-vervoerregioamsterdam.student.fdnd.nl/links
 
